@@ -1,0 +1,10 @@
+==PROF== Connected to process 4911 (/home/ubuntu/cs149-ncu/saxpy)
+Max error: 0.000000
+==PROF== Disconnected from process 4911
+"ID","Process ID","Process Name","Host Name","Kernel Name","Context","Stream","Block Size","Grid Size","Device","CC","Section Name","Metric Name","Metric Unit","Metric Value","Rule Name","Rule Type","Rule Description","Estimated Speedup Type","Estimated Speedup"
+"0","4911","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","Compute Workload Analysis","Executed Ipc Active","inst/cycle","0.33",
+"0","4911","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","Compute Workload Analysis","Executed Ipc Elapsed","inst/cycle","0.31",
+"0","4911","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","Compute Workload Analysis","Issue Slots Busy","%","8.52",
+"0","4911","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","Compute Workload Analysis","Issued Ipc Active","inst/cycle","0.34",
+"0","4911","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","Compute Workload Analysis","SM Busy","%","8.52",
+"0","4911","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","ComputeWorkloadAnalysis","","","","HighPipeUtilization","OPT","All compute pipelines are under-utilized. Either this workload is very small or it doesn't issue enough warps per scheduler. Check the Launch Statistics and Scheduler Statistics sections for further details.","local","96.67"

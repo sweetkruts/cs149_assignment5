@@ -1,0 +1,13 @@
+==PROF== Connected to process 4860 (/home/ubuntu/cs149-ncu/saxpy)
+Max error: 0.000000
+==PROF== Disconnected from process 4860
+"ID","Process ID","Process Name","Host Name","Kernel Name","Context","Stream","Block Size","Grid Size","Device","CC","Section Name","Metric Name","Metric Unit","Metric Value"
+"0","4860","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","Memory Workload Analysis","Memory Throughput","byte/s","258655647382.92"
+"0","4860","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","Memory Workload Analysis","Mem Busy","%","28.77"
+"0","4860","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","Memory Workload Analysis","Max Bandwidth","%","86.57"
+"0","4860","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","Memory Workload Analysis","L1/TEX Hit Rate","%","32.97"
+"0","4860","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","Memory Workload Analysis","L2 Compression Success Rate","%","0"
+"0","4860","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","Memory Workload Analysis","L2 Compression Ratio","","0"
+"0","4860","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","Memory Workload Analysis","L2 Compression Input Sectors","sector","0"
+"0","4860","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","Memory Workload Analysis","L2 Hit Rate","%","33.68"
+"0","4860","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","Memory Workload Analysis","Mem Pipes Busy","%","16.14"

@@ -1,0 +1,13 @@
+==PROF== Connected to process 4959 (/home/ubuntu/cs149-ncu/saxpy)
+Max error: 0.000000
+==PROF== Disconnected from process 4959
+"ID","Process ID","Process Name","Host Name","Kernel Name","Context","Stream","Block Size","Grid Size","Device","CC","Section Name","Metric Name","Metric Unit","Metric Value","Rule Name","Rule Type","Rule Description","Estimated Speedup Type","Estimated Speedup"
+"0","4959","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","Occupancy","Block Limit SM","block","24",
+"0","4959","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","Occupancy","Block Limit Registers","block","16",
+"0","4959","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","Occupancy","Block Limit Shared Mem","block","16",
+"0","4959","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","Occupancy","Block Limit Warps","block","6",
+"0","4959","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","Occupancy","Theoretical Active Warps per SM","warp","48",
+"0","4959","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","Occupancy","Theoretical Occupancy","%","100",
+"0","4959","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","Occupancy","Achieved Occupancy","%","85.51",
+"0","4959","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","Occupancy","Achieved Active Warps Per SM","warp","41.05",
+"0","4959","saxpy","127.0.0.1","saxpy_kernel(int, float, float *, float *)","1","7","(256, 1, 1)","(4096, 1, 1)","0","8.9","Occupancy","","","","AchievedOccupancy","OPT","The difference between calculated theoretical (100.0%) and measured achieved occupancy (85.5%) can be the result of warp scheduling overheads or workload imbalances during the kernel execution. Load imbalances can occur between warps within a block as well as across blocks of the same kernel. See the CUDA Best Practices Guide (https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#occupancy) for more details on optimizing occupancy.","local","14.49"
